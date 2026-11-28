@@ -2,6 +2,8 @@
   <img src="docs/assets/gazo-analizator-banner.svg" alt="Gazo Analizator" width="100%">
 </p>
 
+[![Скачать проект](https://img.shields.io/badge/Скачать_весь_проект-ZIP-blue?style=for-the-badge)](https://github.com/valuncilh/gazo_analizator/archive/refs/heads/main.zip)
+
 # Сигнализатор утечки газа
 
 Курсовой проект МАИ по дисциплине «Основы конструирования и технологии производства РЭС». Разработка конструкции и технологии изготовления учебного сигнализатора утечки газа.
