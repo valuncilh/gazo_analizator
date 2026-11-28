@@ -52,7 +52,7 @@
 ## Электронные исходники
 
 - **KiCad 10:** открыть [gazo_e3_implementation.kicad_pro](cad/kicad/gazo_e3_implementation.kicad_pro). Схема, PCB, WKS и локальные библиотеки лежат рядом. Не переносить отдельную схему без папки проекта.
-- **FreeCAD:** открыть [enclosure.FCStd](cad/freecad/enclosure.FCStd). В модели имеются страницы TechDraw; SVG-шаблоны также доступны отдельно для восстановления.
+- **FreeCAD:** открыть [enclosure.FCStd](cad/freecad/enclosure.FCStd). В модели имеются страницы TechDraw, SVG-шаблоны также доступны отдельно для восстановления.
 - **РПЗ:** редактировать `docs/report.docx`. PDF является версией для просмотра и печати.
 - **Gerber:** [скачать производственный архив](manufacturing/gerber.zip). Инструкция и скрипт [штатного экспорта](manufacturing/README.md).
 
