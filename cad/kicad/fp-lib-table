@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "GazoE3")(type "KiCad")(uri "${KIPRJMOD}/GazoE3.pretty")(options "")(descr "Footprints extracted from saved board")))

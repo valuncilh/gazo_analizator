@@ -1,0 +1,23 @@
+# KiCad: local settings, locks, backup files
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+# FreeCAD
+*.FCStd1
+*.FCStd.*
+*.FCBak
+# Office and OS
+~$*
+.~lock.*#
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+*.pyc
+# Local working files; generated Gerber ZIP intentionally tracked
+*.tmp.zip
