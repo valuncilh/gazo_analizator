@@ -14,7 +14,6 @@
 
 | Документ | Просмотр | Редактирование |
 |---|---|---|
-| Задание на курсовое проектирование | [PDF](docs/assignment.pdf) | [DOCX](docs/assignment_editable.docx) |
 | Расчётно-пояснительная записка (38 листов) | [PDF](docs/report.pdf) | [DOCX](docs/report.docx) |
 | Комплект чертежей А4 (6 листов) | [PDF](docs/drawings_a4.pdf) | CAD ниже |
 | Перечень элементов (ПЭ3) | [PDF](docs/drawings/element_list.pdf) | [CSV элементной базы](calculations/bom.csv) |
